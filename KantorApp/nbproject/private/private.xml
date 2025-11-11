@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/kantorapp/KantorApp.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/config/Koneksi.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/model/Pegawai.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/model/Divisi.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/model/Proyek.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/model/Kehadiran.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/model/User.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/dao/PegawaiDAO.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/dao/DivisiDAO.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/dao/ProyekDAO.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/dao/KehadiranDAO.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/dao/UserDAO.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/view/FrameDashboard.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/view/FrameLogin.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/view/FramePegawai.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/view/FrameDivisi.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/view/FrameProyek.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/view/FrameKehadiran.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/view/FrameUser.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/controller/LoginController.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/controller/PegawaiController.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/controller/DivisiController.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/controller/ProyekController.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/controller/KehadiranController.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/controller/UserController.java</file>
+            <file>file:/C:/Users/User/OneDrive/Gambar/Dokumen/NetBeansProjects/KantorApp/src/model/Login.java</file>
+        </group>
+    </open-files>
+</project-private>
